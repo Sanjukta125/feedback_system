@@ -1,0 +1,857 @@
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 15:55:08] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 15:55:08] "GET /static/css/style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 15:55:09] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 15:57:48] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 15:57:48] "GET /static/css/style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 15:57:48] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 15:57:55] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 15:57:55] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 15:58:03] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 15:58:03] "GET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 15:58:04] "GET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 15:58:04] "GET /register?__debugger__=yes&cmd=resource&f=console.png&s=edIOjoTmP1ONaF1WP4Cw HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 15:58:04] "GET /register?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:03:10] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:03:10] "[36mGET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:03:10] "[36mGET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:03:10] "[36mGET /register?__debugger__=yes&cmd=resource&f=console.png&s=edIOjoTmP1ONaF1WP4Cw HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:06:41] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:06:41] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:08:22] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:08:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:08:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:08:33] "[32mPOST /register HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:08:33] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:08:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:09:03] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:09:03] "GET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:09:03] "GET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:09:03] "GET /login?__debugger__=yes&cmd=resource&f=console.png&s=msZnQXkkrbHrukDoUfL1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:09:03] "GET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:09:33] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:09:33] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:09:33] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:09:33] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=msZnQXkkrbHrukDoUfL1 HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:16:54] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:16:54] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:16:54] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:16:54] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=msZnQXkkrbHrukDoUfL1 HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:21:41] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:22:15] "[32mPOST /register HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:22:15] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:22:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:22:44] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:22:44] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:22:44] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:22:44] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=msZnQXkkrbHrukDoUfL1 HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:23:33] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:23:33] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:23:33] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:23:33] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=msZnQXkkrbHrukDoUfL1 HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:24:02] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:24:02] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:24:02] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 16:24:02] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=msZnQXkkrbHrukDoUfL1 HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:22:39] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:22:39] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:22:39] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:22:39] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=msZnQXkkrbHrukDoUfL1 HTTP/1.1[0m" 304 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:29:15] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:29:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:29:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:29:24] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:29:24] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:29:38] "[32mPOST /login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:29:38] "GET /submit_feedback HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:29:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:30:04] "[32mPOST /submit_feedback HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:30:04] "GET /submit_feedback HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [20/Sep/2025 18:30:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:15:27] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:15:27] "GET /static/css/style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:15:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:15:58] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:15:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:18:15] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:18:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:18:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:23:36] "GET /admin/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:23:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:26:30] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:26:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+INFO:mysql.connector:package: mysql.connector.plugins
+INFO:mysql.connector:plugin_name: caching_sha2_password
+INFO:mysql.connector:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+INFO:mysql.connector:package: mysql.connector.plugins
+INFO:mysql.connector:plugin_name: mysql_native_password
+INFO:mysql.connector:AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+DEBUG:mysql.connector:# request: b'\x90_+\x8b\xb6\x9c\x87\x8c-\xa5\x01\x8f\xb3h\xddp@\xf0M\x97' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:27:59] "[32mPOST /register HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:27:59] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:27:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'\xb2\x11\x10\xedq0|\x93\xd76\xa5e\xect\xe4|\xec\x13\xfa)' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:34:33] "[32mPOST /login HTTP/1.1[0m" 302 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'\xb9,\xb5*\xaf\xff\x18\\6\x911\x85\xc4\xcb\xf8\x99]n\x88\x00' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:34:33] "GET /submit_feedback HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:34:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'C\xa0suTR\x88\xcf\x91\xce\xe3\xa4Q\xb4T\xa8\xa7y\xd1`' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'"v\x82\x99\xa9\xdec\xc9p\x00\xa7\'\xe0d\xfbEG0\x90h' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:35:07] "[32mPOST /submit_feedback HTTP/1.1[0m" 302 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'\x15\x9f\x9e&\xe0\x98\xf3\x87\xf1\xe7>\x97\\[\x0e\xdb\x10\x85\x0e\xa4' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:35:07] "GET /submit_feedback HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:35:07] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'\xdb\x19Hv\x90\xac\x93\x18\xb7\xce\x9dG\xa4B\xfc\x85\xffYKH' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'Z\xef]\x16\xce\xff\x11L,p\x16U\xbf|\xab_p&(U' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:36:53] "[32mPOST /submit_feedback HTTP/1.1[0m" 302 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b"P'\x85\xb9\xa2 X\xbdn \xfb\xe3\xf1\xfaa*\xd4*Z\xc4" size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:36:53] "GET /submit_feedback HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:36:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:41:38] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:41:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'Z3>X\x8cw\xf2\x8c.\x9ef6\xf3\x19\xd2\x8a\x05\xcd\xcb;' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:41:50] "[32mPOST /login HTTP/1.1[0m" 302 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'_\xaa\x1b\xba\xc5\x89\xb6V\xaa{\xc8\x02\xb9\xcd\x8f\xfd\x952`\xdb' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:41:50] "GET /submit_feedback HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:41:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'_\xdf{2\xbaU#\xba\xa3K(2\x03\x03\xdd6F(\t\xc8' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'\x9b6\x1dVk\x9e^\x02V\xd2\x0c\xd7\xec\x18\x1f\x1b\xaf\x91;\xb1' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:41:58] "[32mPOST /submit_feedback HTTP/1.1[0m" 302 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'\xa4\x82[\xf9\xad\xc5\x1a\xd8%\x1cp\xde\xf2\x1cLw\x05,\xbe\x0e' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:41:59] "GET /submit_feedback HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:41:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\exceptions.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\exceptions.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\routes\\student_routes.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\routes\\student_routes.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+INFO:werkzeug: * Debugger PIN: 619-997-769
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+INFO:mysql.connector:package: mysql.connector.plugins
+INFO:mysql.connector:plugin_name: caching_sha2_password
+INFO:mysql.connector:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+INFO:mysql.connector:package: mysql.connector.plugins
+INFO:mysql.connector:plugin_name: mysql_native_password
+INFO:mysql.connector:AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+DEBUG:mysql.connector:# request: b'\xf0_\x07\x96\xd3\x95Gn \xbdl|\xd0\x0c\r)#+\x0e\x92' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:51:34] "GET /submit_feedback HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:51:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:51:38] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:51:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'\xd0\xa6\xdc\x07/\x860\x1c\xc0\xdf\x89\xb5V\x84_\xd5\x7fa>\xbf' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:51:49] "[32mPOST /login HTTP/1.1[0m" 302 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b"\xdf\xe1~\xb47\xf2\xe3\xd3\xc8\xdbp\xe9\x93g\x8a\x83!\x05'1" size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:51:49] "GET /submit_feedback HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:51:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'\xf5_qh\xed\xe4\xdf\x8dx\xee>\n\xe4\xd5MD\xce/\xad\x8c' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'wI\xbd\x1a\x8b7)\xf0U\x01H\x8b\xae\x94\x9a\xc2r\x03yM' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:52:04] "[35m[1mPOST /submit_feedback HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:52:04] "GET /submit_feedback?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:52:04] "GET /submit_feedback?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:52:05] "GET /submit_feedback?__debugger__=yes&cmd=resource&f=console.png&s=1zvzdKCpfrLG6XvAy8MY HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:52:05] "GET /submit_feedback?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:53:57] "GET /admin/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:53:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'q\x07B\xe8nE\x97\xc6)\x04g\x00\xb3aI\xd12+xR' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:54:28] "POST /admin/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:54:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b';cA\xa4l\xb1\x90\x9dNO\xcb\xe0\xf5RF\x9b\x08\x0e6K' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:55:11] "POST /admin/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 18:55:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\routes\\admin_routes.py', reloading
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\routes\\admin_routes.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\admin.py', reloading
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\admin.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\admin.py', reloading
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\admin.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+INFO:mysql.connector:package: mysql.connector.plugins
+INFO:mysql.connector:plugin_name: caching_sha2_password
+INFO:mysql.connector:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+INFO:mysql.connector:package: mysql.connector.plugins
+INFO:mysql.connector:plugin_name: mysql_native_password
+INFO:mysql.connector:AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+DEBUG:mysql.connector:# request: b'\x99\x89\xce\xf7\xe3\x0f\xde\xd5\x80\x90S\x92\xcb\x8f\xda%\xde\xba\x14\xe3' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:02:33] "[32mPOST /admin/login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:02:33] "[35m[1mGET /admin/view_feedback HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:02:33] "GET /admin/view_feedback?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:02:33] "GET /admin/view_feedback?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:02:33] "GET /admin/view_feedback?__debugger__=yes&cmd=resource&f=console.png&s=Q3VIcjIC13pNPpfESq2T HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:02:33] "GET /admin/view_feedback?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:02:38] "GET /admin/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:02:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'8:\xb6S\xb8M\x15;\\\xb9V\xf8u\xef\x1c\xc2\x91@:g' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:03:09] "[32mPOST /admin/login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:03:09] "[35m[1mGET /admin/view_feedback HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:03:09] "[36mGET /admin/view_feedback?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:03:09] "[36mGET /admin/view_feedback?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:03:09] "[36mGET /admin/view_feedback?__debugger__=yes&cmd=resource&f=console.png&s=Q3VIcjIC13pNPpfESq2T HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:05:31] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:05:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:05:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:05:34] "GET /admin/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:05:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+INFO:mysql.connector:package: mysql.connector.plugins
+INFO:mysql.connector:plugin_name: caching_sha2_password
+INFO:mysql.connector:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+INFO:mysql.connector:package: mysql.connector.plugins
+INFO:mysql.connector:plugin_name: mysql_native_password
+INFO:mysql.connector:AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+DEBUG:mysql.connector:# request: b'U\x9c\xdf~\xff?F\x8f\xdb\xad\xb33m\xaf\xe7\r\xb5\x98\xad\x1e' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:05:49] "[32mPOST /admin/login HTTP/1.1[0m" 302 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'\x8b(t\xda\xd9\xba\x0eR8\t\x92\xe3a\xf7\x89\xfe\x97\xa5U\xa3' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:05:49] "[35m[1mGET /admin/view_feedback HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:05:49] "[36mGET /admin/view_feedback?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:05:49] "[36mGET /admin/view_feedback?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 20:05:49] "GET /admin/view_feedback?__debugger__=yes&cmd=resource&f=console.png&s=Yzg3YY70E1DegOvj3bat HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\admin.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\admin.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\routes\\admin_routes.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\routes\\admin_routes.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\routes\\admin_routes.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\routes\\admin_routes.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 21:29:09] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 21:29:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 21:29:10] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 21:29:12] "GET /admin/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 21:29:12] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+INFO:mysql.connector:package: mysql.connector.plugins
+INFO:mysql.connector:plugin_name: caching_sha2_password
+INFO:mysql.connector:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+INFO:mysql.connector:package: mysql.connector.plugins
+INFO:mysql.connector:plugin_name: mysql_native_password
+INFO:mysql.connector:AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+DEBUG:mysql.connector:# request: b'\xf9\t\xeam\ri\x0euE)\xe2\xfbM_[\xde\xc6H\x15\xcc' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 21:29:22] "[32mPOST /admin/login HTTP/1.1[0m" 302 -
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+DEBUG:mysql.connector:# request: b'uwi\x1e\xad\x7f\xa1\x81xht\x11\x14\x7f\xdb3\xe0\x01\xc7\x94' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 21:29:22] "[35m[1mGET /admin/view_feedback HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 21:29:22] "[36mGET /admin/view_feedback?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 21:29:22] "[36mGET /admin/view_feedback?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 21:29:22] "GET /admin/view_feedback?__debugger__=yes&cmd=resource&f=console.png&s=Rf2asPZlGlKHORGrEqJN HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Detected change in 'C:\\Users\\hp\\pythonWork\\student_feedback\\models\\feedback.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 655-840-337
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 619-997-769
+DEBUG:mysql.connector:Building SSL context
+DEBUG:mysql.connector:Switching to SSL
+DEBUG:mysql.connector:SSL has been enabled
+DEBUG:mysql.connector:Starting authorization phase
+DEBUG:mysql.connector:The provided initial strategy is caching_sha2_password
+INFO:mysql.connector:package: mysql.connector.plugins
+INFO:mysql.connector:plugin_name: caching_sha2_password
+INFO:mysql.connector:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+DEBUG:mysql.connector:Server's response is an auth switch request
+DEBUG:mysql.connector:Switching to strategy mysql_native_password
+INFO:mysql.connector:package: mysql.connector.plugins
+INFO:mysql.connector:plugin_name: mysql_native_password
+INFO:mysql.connector:AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+DEBUG:mysql.connector:# request: b'\xc7\xe7\x11\x7f\nt\x9av\xb7\x8e\xb8\xb2\x8d\xa2R%\x05\x95\xc7e' size: 20
+DEBUG:mysql.connector:# server response packet: b'\x07\x00\x00\x05\x00\x00\x00\x02\x00\x00\x00'
+DEBUG:mysql.connector:mysql_native_password completed succesfully
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 21:36:56] "GET /admin/view_feedback HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [21/Sep/2025 21:36:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 975-446-184
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 08:35:21] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 08:35:21] "GET /static/css/style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 08:35:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug: * Detected change in '/home/sanjukta/pythonTraining/student_feedback/models/admin.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 975-446-184
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:31:24] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:31:24] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:31:25] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:33:57] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:33:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:34:16] "[32mPOST /register HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:34:16] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:34:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:34:32] "[32mPOST /login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:34:32] "GET /submit_feedback HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:34:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:34:48] "[32mPOST /submit_feedback HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:34:48] "GET /submit_feedback HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:34:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:35:40] "GET /admin/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:35:40] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:36:02] "POST /admin/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [22/Sep/2025 10:36:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in '/home/sanjukta/pythonTraining/student_feedback/app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 975-446-184
+INFO:werkzeug: * Detected change in '/home/sanjukta/pythonTraining/student_feedback/app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 975-446-184
+INFO:werkzeug: * Detected change in '/home/sanjukta/pythonTraining/student_feedback/app.py', reloading
+INFO:werkzeug: * Restarting with stat
+2025-09-22 14:04:12,542 - WARNING -  * Debugger is active!
+2025-09-22 14:04:12,548 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 14:04:22,610 - INFO -  * Detected change in '/home/sanjukta/pythonTraining/student_feedback/app.py', reloading
+2025-09-22 14:04:22,971 - WARNING -  * Debugger is active!
+2025-09-22 14:04:22,975 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 14:04:52,121 - INFO -  * Detected change in '/home/sanjukta/pythonTraining/student_feedback/routes/admin_routes.py', reloading
+2025-09-22 14:43:25,294 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-22 14:43:25,294 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-22 14:43:25,295 - INFO -  * Restarting with stat
+2025-09-22 14:43:25,553 - WARNING -  * Debugger is active!
+2025-09-22 14:43:25,557 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 14:43:55,716 - INFO -  * Detected change in '/home/sanjukta/pythonTraining/student_feedback/app.py', reloading
+2025-09-22 14:43:55,785 - INFO -  * Restarting with stat
+2025-09-22 14:43:56,016 - WARNING -  * Debugger is active!
+2025-09-22 14:43:56,019 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 14:45:20,965 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-22 14:45:20,966 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-22 14:45:20,967 - INFO -  * Restarting with stat
+2025-09-22 14:45:21,227 - WARNING -  * Debugger is active!
+2025-09-22 14:45:21,232 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 14:50:14,696 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:14] "GET / HTTP/1.1" 200 -
+2025-09-22 14:50:14,736 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:14] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 14:50:15,009 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-22 14:50:20,507 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:20] "GET /login HTTP/1.1" 200 -
+2025-09-22 14:50:20,530 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 14:50:23,654 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:23] "GET /admin/login HTTP/1.1" 200 -
+2025-09-22 14:50:23,681 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 14:50:30,343 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:30] "GET /login HTTP/1.1" 200 -
+2025-09-22 14:50:30,366 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 14:50:38,669 - INFO - Student logged in: priya@gmail.com
+2025-09-22 14:50:38,670 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:38] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-09-22 14:50:38,735 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:38] "GET /submit_feedback HTTP/1.1" 200 -
+2025-09-22 14:50:38,758 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 14:50:56,011 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:56] "GET /admin/login HTTP/1.1" 200 -
+2025-09-22 14:50:56,035 - INFO - 127.0.0.1 - - [22/Sep/2025 14:50:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 14:52:23,547 - INFO - 127.0.0.1 - - [22/Sep/2025 14:52:23] "[32mPOST /admin/login HTTP/1.1[0m" 302 -
+2025-09-22 14:52:23,628 - INFO - 127.0.0.1 - - [22/Sep/2025 14:52:23] "GET /admin/view_feedback HTTP/1.1" 200 -
+2025-09-22 14:52:23,651 - INFO - 127.0.0.1 - - [22/Sep/2025 14:52:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 14:58:49,924 - INFO - 127.0.0.1 - - [22/Sep/2025 14:58:49] "[35m[1mGET /admin/view_feedback HTTP/1.1[0m" 500 -
+2025-09-22 14:58:49,948 - INFO - 127.0.0.1 - - [22/Sep/2025 14:58:49] "GET /admin/view_feedback?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-09-22 14:58:49,949 - INFO - 127.0.0.1 - - [22/Sep/2025 14:58:49] "GET /admin/view_feedback?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-09-22 14:58:50,223 - INFO - 127.0.0.1 - - [22/Sep/2025 14:58:50] "GET /admin/view_feedback?__debugger__=yes&cmd=resource&f=console.png&s=QMLDJVjdxYa1qRLlEykX HTTP/1.1" 200 -
+2025-09-22 14:58:50,249 - INFO - 127.0.0.1 - - [22/Sep/2025 14:58:50] "GET /admin/view_feedback?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-09-22 14:59:13,446 - INFO - 127.0.0.1 - - [22/Sep/2025 14:59:13] "[33mGET /admin HTTP/1.1[0m" 404 -
+2025-09-22 15:03:43,282 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-22 15:03:43,282 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-22 15:03:43,283 - INFO -  * Restarting with stat
+2025-09-22 15:03:43,504 - WARNING -  * Debugger is active!
+2025-09-22 15:03:43,507 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 15:04:06,563 - INFO - 127.0.0.1 - - [22/Sep/2025 15:04:06] "GET / HTTP/1.1" 200 -
+2025-09-22 15:04:06,600 - INFO - 127.0.0.1 - - [22/Sep/2025 15:04:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 15:04:06,887 - INFO - 127.0.0.1 - - [22/Sep/2025 15:04:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-22 15:04:08,622 - INFO - 127.0.0.1 - - [22/Sep/2025 15:04:08] "GET /admin/login HTTP/1.1" 200 -
+2025-09-22 15:04:08,646 - INFO - 127.0.0.1 - - [22/Sep/2025 15:04:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 15:04:41,891 - INFO - 127.0.0.1 - - [22/Sep/2025 15:04:41] "GET /admin/login HTTP/1.1" 200 -
+2025-09-22 15:04:41,910 - INFO - 127.0.0.1 - - [22/Sep/2025 15:04:41] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 15:04:51,037 - INFO - 127.0.0.1 - - [22/Sep/2025 15:04:51] "[32mPOST /admin/login HTTP/1.1[0m" 302 -
+2025-09-22 15:04:51,134 - INFO - 127.0.0.1 - - [22/Sep/2025 15:04:51] "GET /admin/view_feedback HTTP/1.1" 200 -
+2025-09-22 15:04:51,152 - INFO - 127.0.0.1 - - [22/Sep/2025 15:04:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 15:09:38,600 - INFO - 127.0.0.1 - - [22/Sep/2025 15:09:38] "GET /admin/view_feedback HTTP/1.1" 200 -
+2025-09-22 15:09:38,620 - INFO - 127.0.0.1 - - [22/Sep/2025 15:09:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 15:10:21,389 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-22 15:10:21,389 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-22 15:10:21,390 - INFO -  * Restarting with stat
+2025-09-22 15:10:21,675 - WARNING -  * Debugger is active!
+2025-09-22 15:10:21,678 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 15:10:29,959 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-22 15:10:29,959 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-22 15:10:29,960 - INFO -  * Restarting with stat
+2025-09-22 15:10:30,216 - WARNING -  * Debugger is active!
+2025-09-22 15:10:30,219 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 15:10:36,469 - INFO - 127.0.0.1 - - [22/Sep/2025 15:10:36] "GET /admin/view_feedback HTTP/1.1" 200 -
+2025-09-22 15:10:36,501 - INFO - 127.0.0.1 - - [22/Sep/2025 15:10:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 15:13:18,160 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-22 15:13:18,160 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-22 15:13:18,161 - INFO -  * Restarting with stat
+2025-09-22 15:13:18,400 - WARNING -  * Debugger is active!
+2025-09-22 15:13:18,404 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 15:13:39,577 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-22 15:13:39,577 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-22 15:13:39,578 - INFO -  * Restarting with stat
+2025-09-22 15:13:39,825 - WARNING -  * Debugger is active!
+2025-09-22 15:13:39,828 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 15:15:30,021 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-22 15:15:30,021 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-22 15:15:30,022 - INFO -  * Restarting with stat
+2025-09-22 15:15:30,279 - WARNING -  * Debugger is active!
+2025-09-22 15:15:30,282 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 15:16:34,591 - INFO -  * Detected change in '/home/sanjukta/pythonTraining/student_feedback/app.py', reloading
+2025-09-22 15:16:34,685 - INFO -  * Restarting with stat
+2025-09-22 15:16:35,148 - WARNING -  * Debugger is active!
+2025-09-22 15:16:35,151 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 15:16:40,476 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.4:5001
+2025-09-22 15:16:40,476 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-22 15:16:40,478 - INFO -  * Restarting with stat
+2025-09-22 15:16:40,723 - WARNING -  * Debugger is active!
+2025-09-22 15:16:40,726 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 15:17:36,822 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-09-22 15:17:36,822 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-22 15:18:33,113 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-09-22 15:18:33,113 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-22 15:22:17,068 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.1.4:5001
+2025-09-22 15:22:17,069 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-22 15:22:17,070 - INFO -  * Restarting with stat
+2025-09-22 15:22:17,314 - WARNING -  * Debugger is active!
+2025-09-22 15:22:17,317 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 15:22:36,418 - INFO -  * Detected change in '/home/sanjukta/pythonTraining/student_feedback/app.py', reloading
+2025-09-22 15:22:36,475 - INFO -  * Restarting with stat
+2025-09-22 15:22:36,729 - WARNING -  * Debugger is active!
+2025-09-22 15:22:36,733 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 15:22:48,798 - INFO -  * Detected change in '/home/sanjukta/pythonTraining/student_feedback/app.py', reloading
+2025-09-22 15:22:48,859 - INFO -  * Restarting with stat
+2025-09-22 15:22:49,087 - WARNING -  * Debugger is active!
+2025-09-22 15:22:49,090 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 15:22:56,167 - INFO - Home page accessed
+2025-09-22 15:22:56,199 - INFO - 127.0.0.1 - - [22/Sep/2025 15:22:56] "GET / HTTP/1.1" 200 -
+2025-09-22 15:22:56,260 - INFO - 127.0.0.1 - - [22/Sep/2025 15:22:56] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-09-22 15:22:56,319 - INFO - 127.0.0.1 - - [22/Sep/2025 15:22:56] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-22 15:23:03,444 - INFO - 127.0.0.1 - - [22/Sep/2025 15:23:03] "GET /admin/login HTTP/1.1" 200 -
+2025-09-22 15:23:03,464 - INFO - 127.0.0.1 - - [22/Sep/2025 15:23:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 15:23:06,257 - INFO - 127.0.0.1 - - [22/Sep/2025 15:23:06] "GET /admin/login HTTP/1.1" 200 -
+2025-09-22 15:23:06,274 - INFO - 127.0.0.1 - - [22/Sep/2025 15:23:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 15:23:57,460 - INFO -  * Detected change in '/home/sanjukta/pythonTraining/student_feedback/app.py', reloading
+2025-09-22 15:23:57,536 - INFO -  * Restarting with stat
+2025-09-22 15:23:57,790 - WARNING -  * Debugger is active!
+2025-09-22 15:23:57,793 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 15:24:06,105 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-22 15:24:06,105 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-22 15:24:06,106 - INFO -  * Restarting with stat
+2025-09-22 15:24:06,352 - WARNING -  * Debugger is active!
+2025-09-22 15:24:06,355 - INFO -  * Debugger PIN: 975-446-184
+2025-09-22 15:24:10,785 - INFO - Home page accessed
+2025-09-22 15:24:10,816 - INFO - 127.0.0.1 - - [22/Sep/2025 15:24:10] "GET / HTTP/1.1" 200 -
+2025-09-22 15:24:10,859 - INFO - 127.0.0.1 - - [22/Sep/2025 15:24:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 15:24:15,859 - INFO - 127.0.0.1 - - [22/Sep/2025 15:24:15] "GET /admin/login HTTP/1.1" 200 -
+2025-09-22 15:24:15,880 - INFO - 127.0.0.1 - - [22/Sep/2025 15:24:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 15:25:19,169 - INFO - 127.0.0.1 - - [22/Sep/2025 15:25:19] "[32mPOST /admin/login HTTP/1.1[0m" 302 -
+2025-09-22 15:25:19,253 - INFO - 127.0.0.1 - - [22/Sep/2025 15:25:19] "GET /admin/view_feedback HTTP/1.1" 200 -
+2025-09-22 15:25:19,271 - INFO - 127.0.0.1 - - [22/Sep/2025 15:25:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -

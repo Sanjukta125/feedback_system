@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="mb-4 text-center">Submit Feedback</h2>
+
+<form method="POST" class="card p-4 shadow-sm">
+    <div class="mb-3">
+        <label class="form-label">Select Course</label>
+        <select name="course_id" class="form-select" required>
+            {% for course in courses %}
+            <option value="{{ course.course_id }}" 
+                    {% if course.already_submitted %} disabled {% endif %}>
+                {{ course.course_name }} - {{ course.faculty_name }}
+                {% if course.already_submitted %}(Already Submitted) {% endif %}
+            </option>
+            {% endfor %}
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Rating (1-5)</label>
+        <input type="number" name="rating" class="form-control" min="1" max="5" required>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Comments</label>
+        <textarea name="comments" class="form-control" rows="3"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100"
+            {% if not courses or courses|selectattr("already_submitted", "equalto", False)|list|length == 0 %} disabled {% endif %}>
+        Submit Feedback
+    </button>
+</form>
+{% endblock %}
