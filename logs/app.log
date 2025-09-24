@@ -855,3 +855,42 @@ INFO:werkzeug: * Restarting with stat
 2025-09-22 15:25:19,169 - INFO - 127.0.0.1 - - [22/Sep/2025 15:25:19] "[32mPOST /admin/login HTTP/1.1[0m" 302 -
 2025-09-22 15:25:19,253 - INFO - 127.0.0.1 - - [22/Sep/2025 15:25:19] "GET /admin/view_feedback HTTP/1.1" 200 -
 2025-09-22 15:25:19,271 - INFO - 127.0.0.1 - - [22/Sep/2025 15:25:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 16:29:30,780 - INFO - Home page accessed
+2025-09-22 16:29:30,782 - INFO - 127.0.0.1 - - [22/Sep/2025 16:29:30] "GET / HTTP/1.1" 200 -
+2025-09-22 16:29:30,801 - INFO - 127.0.0.1 - - [22/Sep/2025 16:29:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-22 16:29:33,705 - INFO - 127.0.0.1 - - [22/Sep/2025 16:29:33] "GET /register HTTP/1.1" 200 -
+2025-09-22 16:29:33,723 - INFO - 127.0.0.1 - - [22/Sep/2025 16:29:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-24 12:17:17,141 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-24 12:17:17,141 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 12:17:17,142 - INFO -  * Restarting with stat
+2025-09-24 12:17:17,402 - WARNING -  * Debugger is active!
+2025-09-24 12:17:17,406 - INFO -  * Debugger PIN: 975-446-184
+2025-09-24 12:17:24,471 - INFO - Home page accessed
+2025-09-24 12:17:24,505 - INFO - 127.0.0.1 - - [24/Sep/2025 12:17:24] "GET / HTTP/1.1" 200 -
+2025-09-24 12:17:24,567 - INFO - 127.0.0.1 - - [24/Sep/2025 12:17:24] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-24 13:14:45,949 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-24 13:14:45,949 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 13:14:45,950 - INFO -  * Restarting with stat
+2025-09-24 13:14:46,211 - WARNING -  * Debugger is active!
+2025-09-24 13:14:46,215 - INFO -  * Debugger PIN: 975-446-184
+2025-09-24 13:17:57,881 - INFO - 127.0.0.1 - - [24/Sep/2025 13:17:57] "GET /register HTTP/1.1" 200 -
+2025-09-24 13:17:57,918 - INFO - 127.0.0.1 - - [24/Sep/2025 13:17:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-24 13:18:37,300 - INFO - New student registered: Raj (raj@gmail.com)
+2025-09-24 13:18:37,304 - INFO - 127.0.0.1 - - [24/Sep/2025 13:18:37] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-09-24 13:18:37,315 - INFO - 127.0.0.1 - - [24/Sep/2025 13:18:37] "GET /login HTTP/1.1" 200 -
+2025-09-24 13:18:37,334 - INFO - 127.0.0.1 - - [24/Sep/2025 13:18:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-09-24 13:57:12,134 - INFO -  * Detected change in '/home/sanjukta/pythonTraining/student_feedback/config.py', reloading
+2025-09-24 13:57:12,202 - INFO -  * Restarting with stat
+2025-09-24 13:57:12,461 - WARNING -  * Debugger is active!
+2025-09-24 13:57:12,465 - INFO -  * Debugger PIN: 975-446-184
+2025-09-24 14:00:07,413 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-24 14:00:07,413 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-24 14:00:07,414 - INFO -  * Restarting with stat
+2025-09-24 14:00:07,669 - WARNING -  * Debugger is active!
+2025-09-24 14:00:07,673 - INFO -  * Debugger PIN: 975-446-184
+2025-09-24 14:00:12,965 - INFO - Home page accessed
+2025-09-24 14:00:13,000 - INFO - 127.0.0.1 - - [24/Sep/2025 14:00:13] "GET / HTTP/1.1" 200 -
+2025-09-24 14:00:13,079 - INFO - 127.0.0.1 - - [24/Sep/2025 14:00:13] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -

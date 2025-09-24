@@ -1,9 +1,12 @@
+import os
+
 DB_CONFIG = {
-    "host": "localhost",
-    "user": "root",        # Your MySQL user
-    "password": "Admin@123",# Your MySQL password
-    "database": "feedback_system",
-    "port": 3306
+    "host": os.getenv("DB_HOST", "localhost"),
+    "user": os.getenv("DB_USER", "root"),
+    "password": os.getenv("DB_PASSWORD", "Admin@123"),
+    "database": os.getenv("DB_NAME", "feedback_system"),
+    "port": int(os.getenv("DB_PORT", 3306)),
+    "ssl_ca": os.getenv("DB_SSL_CA")  # Optional: only if Aiven requires CA cert
 }
 
-SECRET_KEY = "supersecretkey"
+SECRET_KEY = os.getenv("SECRET_KEY", "supersecretkey")
